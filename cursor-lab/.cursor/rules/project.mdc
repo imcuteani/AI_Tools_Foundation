@@ -1,0 +1,12 @@
+---
+alwaysApply: true
+---
+---
+description: Conventions for the cart app
+alwaysApply: true
+---
+- Use Python 3.9+ and add type hints to every function.
+- Write pytest tests for every new function.
+- Keep functions small and pure. No global state.
+- Use single quotes for strings.
+- Never edit files in the generated/ folder.
